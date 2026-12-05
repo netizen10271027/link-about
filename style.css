@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  font-family: Tahoma, Arial, sans-serif;
+  color: #fff;
+  background:
+    radial-gradient(circle at top, rgba(214, 175, 85, 0.18), transparent 38%),
+    linear-gradient(145deg, #7b101d, #4b0710);
+}
+
+.contact-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 28px 22px 22px;
+  border: 1px solid #c9a34b;
+  border-radius: 22px;
+  background: rgba(101, 13, 24, 0.94);
+  box-shadow: 0 16px 45px rgba(0, 0, 0, 0.28);
+}
+
+h1 {
+  margin: 0 0 22px;
+  color: #f6d77b;
+  text-align: center;
+  font-size: 30px;
+}
+
+.buttons {
+  display: grid;
+  gap: 13px;
+}
+
+.contact-button {
+  min-height: 66px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border-radius: 12px;
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.18s ease, filter 0.18s ease;
+}
+
+.contact-button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+
+.contact-button:focus-visible {
+  outline: 3px solid #f6d77b;
+  outline-offset: 3px;
+}
+
+.contact-button span {
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.contact-button small {
+  font-size: 12px;
+}
+
+.bale {
+  background: #1689d5;
+}
+
+.eitaa {
+  background: #f28c28;
+}
+
+footer {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid #c9a34b;
+  text-align: center;
+  color: #e9d9b6;
+}
+
+footer h2 {
+  margin: 0 0 12px;
+  color: #f6d77b;
+  font-size: 20px;
+}
+
+footer p {
+  margin: 7px 0;
+  font-size: 12px;
+}
+
+@media (max-width: 380px) {
+  .contact-card {
+    padding: 23px 16px 18px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+}
